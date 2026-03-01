@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Deja Vu - Aion Legion Portal",
+  "description": "A premium web portal for the 'Deja Vu' Aion legion featuring announcements, PvP galleries, and an AI-powered legion tactician.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
